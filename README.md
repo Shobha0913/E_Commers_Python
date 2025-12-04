@@ -19,6 +19,5 @@ Technologies Used-
 
 1. Python
 2. Pandas
-3. NumPy
-4. Matplotlib / Seaborn
-5. Jupyter Notebook
+3. Plotly
+4. Jupyter Notebook
